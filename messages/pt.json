@@ -36,12 +36,12 @@
   },
   "about": {
     "title": "Sobre mim",
-    "p1": "Sou Renato Decker. Passei mais de 20 anos gerindo projetos em ambientes onde parar não é uma opção — operações industriais 24/7, times de até 20 pessoas, integrações entre sistemas complexos e clientes com os mais variados níveis de maturidade.",
+    "p1": "Sou Renato Decker, Arquiteto de Soluções. Passei mais de 20 anos gerindo projetos em ambientes onde parar não é uma opção — operações industriais 24/7, times de até 20 pessoas, integrações entre sistemas complexos e clientes com os mais variados níveis de maturidade.",
     "p2": "Não tenho perfil de consultor que entrega metodologia em PowerPoint e vai embora. Fico até o go-live. Ajusto o plano quando o escopo muda na quinta semana. Negocio com stakeholders que têm objetivos conflitantes. E transfiro conhecimento de verdade — para o cliente, para o time, para quem vai manter o sistema funcionando.",
     "p3": "Método importa. Mas o que entrega resultado é pragmatismo, capacidade de adaptação e foco no que realmente importa para o negócio.",
     "badge1": "Operações Industriais 24/7",
     "badge2": "PMO & Portfólio",
-    "badge3": "América Latina — BR, PY, PE",
+    "badge3": "América Latina — BR, PY, PE, VE",
     "profileLink": "Ver perfil completo"
   },
   "contact": {
@@ -113,7 +113,7 @@
       "services": "Serviços"
     },
     "hero": {
-      "tag": "Gestor de Projetos & Especialista em PMO",
+      "tag": "Arquiteto de Soluções & Especialista em PMO",
       "headline": "ERP Implementation & PMO Leadership",
       "subtitle": "20+ anos liderando implantações ERP enterprise, estruturação de PMO e programas complexos em operações industriais críticas no Brasil e América Latina.",
       "location": "Criciúma, SC, Brasil",
@@ -129,51 +129,57 @@
     },
     "summary": {
       "title": "Resumo Executivo",
-      "p1": "Mais de 20 anos entregando projetos de alta complexidade em ambientes onde parar não é uma opção. Da análise técnica à gestão executiva — passando por desenvolvimento de software, liderança de produto e gestão de portfólio — com foco em implantação ERP enterprise e estruturação de PMO em escala.",
+      "p1": "Mais de 20 anos entregando projetos de alta complexidade em ambientes onde parar não é uma opção. Da análise técnica à gestão executiva — passando por desenvolvimento de software, liderança de produto e gestão de portfólio — com foco em implantação ERP enterprise e estruturação de PMO em escala. Atualmente, Arquiteto de Soluções na Agrosys Tecnologia.",
       "p2": "Especialista em programas de implantação multi-módulo com integração entre sistemas legados, plataformas de terceiros e operações 24/7. Experiência na criação de PMO do zero — da definição de metodologia à implementação de governança, rituais e indicadores que funcionam além do projeto inicial.",
-      "p3": "Portfólio com projetos em todas as regiões do Brasil e em mercados da América Latina — Paraguai e Peru — com equipes multidisciplinares de até 20 profissionais, ~45 projetos simultâneos e histórico consistente de entrega dentro do prazo e do escopo acordado."
+      "p3": "Portfólio com projetos em todas as regiões do Brasil e em mercados da América Latina — Paraguai, Peru e Venezuela — com equipes multidisciplinares de até 20 profissionais, ~45 projetos simultâneos e histórico consistente de entrega dentro do prazo e do escopo acordado."
     },
     "exp": {
       "title": "Experiência",
       "company": "Agrosys Tecnologia",
       "total": "21 anos · Tempo integral",
       "r1": {
-        "title": "Gerente de Implantação",
-        "period": "jun 2022 – presente",
-        "duration": "4 anos",
-        "desc": "Gestão da área de Implantação com 6 GPs e 20 consultores, portfólio de ~45 projetos ativos — mais de 20 implantações para novos clientes e +40 em clientes existentes. Projetos em todas as regiões do Brasil e América Latina (Paraguai e Peru). Modelagem da metodologia de implantação, reduzindo custos e tempo de entrega, e formação de gestores de projetos."
+        "title": "Arquiteto de Soluções",
+        "period": "dez 2026 – presente",
+        "duration": "Atual",
+        "desc": "Atuação em pré-vendas técnica (Sales Engineering): entendimento da operação do cliente, desenho da solução ERP e das integrações, e apoio técnico à área comercial. Mais de 20 anos de desenvolvimento, produto e implantação aplicados antes do início do projeto."
       },
       "r2": {
+        "title": "Gerente de Implantação",
+        "period": "jun 2022 – nov 2026",
+        "duration": "4 anos 6 meses",
+        "desc": "Gestão da área de Implantação com 6 GPs e 20 consultores, portfólio de ~45 projetos ativos — mais de 20 implantações para novos clientes e +40 em clientes existentes. Projetos em todas as regiões do Brasil e América Latina (Paraguai e Peru). Modelagem da metodologia de implantação, reduzindo custos e tempo de entrega, e formação de gestores de projetos."
+      },
+      "r3": {
         "title": "Gerente de Produtos",
         "period": "mar 2019 – jun 2022",
         "duration": "3 anos 4 meses",
         "desc": "Liderança de equipe com 14 analistas e desenvolvedores. Implementação de métodos ágeis, gestão de roadmap e backlog de produto. Alinhamento estratégico entre áreas de negócio e tecnologia, priorização de portfólio e gestão de entregas."
       },
-      "r3": {
+      "r4": {
         "title": "Gerente de Portfólio de Projetos",
         "period": "jun 2017 – mar 2019",
         "duration": "1 ano 10 meses",
         "desc": "Apoio ao time de GPs, removendo obstáculos e negociando prioridades, recursos e prazos entre desenvolvimento e negócio. Criação do escritório de projetos da empresa, estabelecendo a metodologia de gerenciamento que estrutura a área até hoje."
       },
-      "r4": {
+      "r5": {
         "title": "Gerente de Atendimento e Suporte",
         "period": "abr 2016 – jun 2017",
         "duration": "1 ano 3 meses",
         "desc": "Gestão das áreas de atendimento nível 1 (6 pessoas) e suporte nível 2 (14 pessoas). Definição e controle de SLA, implantação de indicadores de qualidade e processos de escalação e melhoria contínua."
       },
-      "r5": {
+      "r6": {
         "title": "Gerente de Projetos",
         "period": "jun 2014 – abr 2016",
         "duration": "1 ano 11 meses",
         "desc": "Análise de demandas, estudo de viabilidade e planejamento de projetos. Coordenação do desenvolvimento, controle de prazos e conformidade com requisitos. Acompanhamento in loco nas implantações, garantindo o correto funcionamento do produto entregue ao cliente."
       },
-      "r6": {
+      "r7": {
         "title": "Tech Lead",
         "period": "jun 2012 – jun 2014",
         "duration": "2 anos 1 mês",
         "desc": "Líder técnico dos produtos de PCP, Chão de Fábrica, Estoque, WMS e Logística. Liderança de equipe de 4 pessoas, acompanhamento de performance e distribuição de tarefas. Desenvolvimento em Progress OpenEdge."
       },
-      "r7": {
+      "r8": {
         "title": "Analista de Sistemas / Desenvolvedor",
         "period": "jun 2005 – jun 2012",
         "duration": "7 anos 1 mês",
@@ -276,6 +282,7 @@
         "Brasil — todas as regiões",
         "Paraguai",
         "Peru",
+        "Venezuela",
         "Inglês profissional",
         "Espanhol profissional",
         "Ambiente enterprise global"

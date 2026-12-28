@@ -161,7 +161,7 @@ export default function HomePage() {
             </div>
 
             <div className="relative pl-7 border-l-2 border-[var(--border)] space-y-10">
-              {(["r1","r2","r3","r4","r5","r6","r7"] as const).map((key) => (
+              {(["r1","r2","r3","r4","r5","r6","r7","r8"] as const).map((key) => (
                 <div key={key} className="relative">
                   <div className="absolute -left-[2.4rem] top-1 w-4 h-4 rounded-full bg-[var(--celeste)] ring-4 ring-white" />
                   <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-1">
@@ -262,7 +262,7 @@ export default function HomePage() {
                     {t("international.subtitle")}
                   </p>
                   <div className="flex flex-wrap gap-2">
-                    {(Array.from({ length: 6 }) as unknown[]).map((_, i) => (
+                    {(Array.from({ length: 7 }) as unknown[]).map((_, i) => (
                       <span
                         key={i}
                         className="text-xs font-medium px-3 py-1.5 rounded-full bg-[var(--celeste-pale)] text-[var(--navy)]"

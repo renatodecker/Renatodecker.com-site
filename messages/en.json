@@ -36,12 +36,12 @@
   },
   "about": {
     "title": "About me",
-    "p1": "I'm Renato Decker. I've spent over 20 years managing projects in environments where stopping is not an option — 24/7 industrial operations, teams of up to 20 people, complex system integrations, and clients at vastly different levels of maturity.",
+    "p1": "I'm Renato Decker, a Solutions Architect. I've spent over 20 years managing projects in environments where stopping is not an option — 24/7 industrial operations, teams of up to 20 people, complex system integrations, and clients at vastly different levels of maturity.",
     "p2": "I'm not the consultant who delivers a methodology deck and disappears. I stay through go-live. I adjust the plan when scope changes in week five. I negotiate between stakeholders with conflicting goals. And I make knowledge transfer real — to the client, to their team, to whoever will keep the system running.",
     "p3": "Method matters. But what actually delivers results is pragmatism, adaptability, and an unrelenting focus on what truly matters to the business.",
     "badge1": "24/7 Industrial Operations",
     "badge2": "PMO & Portfolio",
-    "badge3": "Latin America — BR, PY, PE",
+    "badge3": "Latin America — BR, PY, PE, VE",
     "profileLink": "View full profile"
   },
   "contact": {
@@ -113,7 +113,7 @@
       "services": "Services"
     },
     "hero": {
-      "tag": "Project Manager & PMO Specialist",
+      "tag": "Solutions Architect & PMO Specialist",
       "headline": "ERP Implementation & PMO Leadership",
       "subtitle": "20+ years leading enterprise ERP implementations, PMO structuring, and complex programs across critical industrial operations in Brazil and Latin America.",
       "location": "Criciúma, SC, Brazil",
@@ -129,51 +129,57 @@
     },
     "summary": {
       "title": "Executive Summary",
-      "p1": "Over 20 years delivering high-complexity projects in environments where stopping is not an option. From technical analysis to executive management — across software development, product leadership, and portfolio governance — with a focus on enterprise ERP implementation and PMO structuring at scale.",
+      "p1": "Over 20 years delivering high-complexity projects in environments where stopping is not an option. From technical analysis to executive management — across software development, product leadership, and portfolio governance — with a focus on enterprise ERP implementation and PMO structuring at scale. Currently Solutions Architect at Agrosys Tecnologia.",
       "p2": "Specialist in multi-module implementation programs integrating legacy systems, third-party platforms, and 24/7 operations. Experience building PMOs from scratch — from methodology definition to governance implementation, rituals, and KPIs that outlast the initial project.",
-      "p3": "Portfolio spanning projects across all regions of Brazil and Latin American markets — Paraguay and Peru — with cross-functional teams of up to 20 professionals, ~45 simultaneous projects, and a consistent track record of on-time, within-scope delivery."
+      "p3": "Portfolio spanning projects across all regions of Brazil and Latin American markets — Paraguay, Peru, and Venezuela — with cross-functional teams of up to 20 professionals, ~45 simultaneous projects, and a consistent track record of on-time, within-scope delivery."
     },
     "exp": {
       "title": "Experience",
       "company": "Agrosys Tecnologia",
       "total": "21 years · Full-time",
       "r1": {
-        "title": "Implementation Manager",
-        "period": "Jun 2022 – present",
-        "duration": "4 years",
-        "desc": "Managed the Implementation area with 6 PMs and 20 consultants, portfolio of ~45 active projects — 20+ implementations for new clients and 40+ for existing ones. Projects across all regions of Brazil and Latin America (Paraguay and Peru). Redesigned the implementation methodology, reducing costs and delivery time, and developed project managers."
+        "title": "Solutions Architect",
+        "period": "Dec 2026 – present",
+        "duration": "Current",
+        "desc": "Technical pre-sales (Sales Engineering): understanding the client's operation, designing the ERP solution and its integrations, and providing technical support to the sales team. 20+ years of development, product, and implementation experience applied before the project starts."
       },
       "r2": {
+        "title": "Implementation Manager",
+        "period": "Jun 2022 – Nov 2026",
+        "duration": "4 years 6 months",
+        "desc": "Managed the Implementation area with 6 PMs and 20 consultants, portfolio of ~45 active projects — 20+ implementations for new clients and 40+ for existing ones. Projects across all regions of Brazil and Latin America (Paraguay and Peru). Redesigned the implementation methodology, reducing costs and delivery time, and developed project managers."
+      },
+      "r3": {
         "title": "Product Manager",
         "period": "Mar 2019 – Jun 2022",
         "duration": "3 years 4 months",
         "desc": "Led a team of 14 analysts and developers. Implemented agile methods, product roadmap and backlog management. Strategic alignment between business and technology areas, portfolio prioritization, and delivery management."
       },
-      "r3": {
+      "r4": {
         "title": "Software Development Portfolio Manager",
         "period": "Jun 2017 – Mar 2019",
         "duration": "1 year 10 months",
         "desc": "Supported the PM team by removing obstacles and negotiating priorities, resources, and deadlines between development and business. Created the company's project office, establishing the project management methodology that structures the area to this day."
       },
-      "r4": {
+      "r5": {
         "title": "Support & Service Manager",
         "period": "Apr 2016 – Jun 2017",
         "duration": "1 year 3 months",
         "desc": "Managed level-1 support (6 people) and level-2 support (14 people). Defined and controlled SLAs, implemented quality KPIs, escalation processes, and continuous improvement initiatives."
       },
-      "r5": {
+      "r6": {
         "title": "Project Manager",
         "period": "Jun 2014 – Apr 2016",
         "duration": "1 year 11 months",
         "desc": "Requirements analysis, feasibility studies, and project planning. Development coordination, deadline control, and compliance with requirements. On-site follow-up during implementations, ensuring correct functioning of the delivered product."
       },
-      "r6": {
+      "r7": {
         "title": "Tech Lead",
         "period": "Jun 2012 – Jun 2014",
         "duration": "2 years 1 month",
         "desc": "Technical lead for PCP, Shop Floor, Inventory, WMS, and Logistics products. Led a team of 4, monitored performance, and distributed tasks. Development in Progress OpenEdge."
       },
-      "r7": {
+      "r8": {
         "title": "Systems Analyst / Software Developer",
         "period": "Jun 2005 – Jun 2012",
         "duration": "7 years 1 month",
@@ -276,6 +282,7 @@
         "Brazil — all regions",
         "Paraguay",
         "Peru",
+        "Venezuela",
         "Professional English",
         "Professional Spanish",
         "Global enterprise environments"
