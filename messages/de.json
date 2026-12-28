@@ -119,8 +119,8 @@
       "location": "Criciúma, SC, Brasilien",
       "stat1": "20+",
       "stat1label": "Jahre in komplexen Projekten",
-      "stat2": "45",
-      "stat2label": "aktive Projekte im Portfolio",
+      "stat2": "100+",
+      "stat2label": "betreute Kunden",
       "stat3": "24/7",
       "stat3label": "kritische Betriebe geleitet",
       "cta": "Leistungen ansehen",
@@ -131,7 +131,7 @@
       "title": "Executive Summary",
       "p1": "Über 20 Jahre Lieferung hochkomplexer Projekte in Umgebungen, wo Stillstand keine Option ist. Von der technischen Analyse bis zum Executive Management — über Softwareentwicklung, Produktführung und Portfolio-Governance — mit Fokus auf Enterprise-ERP-Implementierung und PMO-Aufbau in der Skalierung. Derzeit Lösungsarchitekt bei Agrosys Tecnologia.",
       "p2": "Spezialist für Multi-Modul-Implementierungsprogramme mit Integration von Legacy-Systemen, Drittanbieter-Plattformen und 24/7-Betrieben. Erfahrung im Aufbau von PMOs von Grund auf — von der Methodendefinition bis zur Governance-Implementierung mit Ritualen und KPIs, die über das Ausgangsprojekt hinaus funktionieren.",
-      "p3": "Portfolio mit Projekten in allen Regionen Brasiliens und lateinamerikanischen Märkten — Paraguay, Peru und Venezuela — mit interdisziplinären Teams von bis zu 20 Fachkräften, ~45 gleichzeitigen Projekten und konsistenter Erfolgsbilanz bei pünktlicher und scope-gerechter Lieferung."
+      "p3": "Portfolio mit Projekten in allen Regionen Brasiliens und lateinamerikanischen Märkten — Paraguay, Peru und Venezuela — mit interdisziplinären Teams von bis zu 20 Fachkräften, über 100 betreuten Kunden und konsistenter Erfolgsbilanz bei pünktlicher und scope-gerechter Lieferung."
     },
     "exp": {
       "title": "Erfahrung",
@@ -147,7 +147,7 @@
         "title": "Implementierungsleiter",
         "period": "Jun 2022 – Nov 2026",
         "duration": "4 Jahre 6 Monate",
-        "desc": "Leitung des Implementierungsbereichs mit 8 PMs und 30 Beratern, Portfolio von ~45 aktiven Projekten — über 20 Neukundenprojekte und +40 bei Bestandskunden. Projekte in ganz Brasilien und Lateinamerika (Paraguay, Peru und Venezuela). Neugestaltung der Implementierungsmethodik mit reduzierten Kosten und Lieferzeiten sowie Entwicklung von Projektmanagern."
+        "desc": "Leitung des ERP-Implementierungsbereichs mit 8 PMs und 30 Beratern: 29 Neukunden-Implementierungen bis zum Go-live geführt und mehr als 400 Projekte bei Bestandskunden abgeschlossen. Über 100 betreute Kunden in 18 Bundesstaaten und allen 5 Regionen Brasiliens sowie Projekte in Paraguay und Venezuela. Neugestaltung der Implementierungsmethodik mit reduzierten Kosten und Lieferzeiten sowie Entwicklung von Projektmanagern."
       },
       "r3": {
         "title": "Produktmanager",
@@ -259,7 +259,7 @@
       "p3": {
         "tag": "PMO · Unternehmensstrukturierung",
         "title": "PMO-Aufbau & Managementmethodik",
-        "scale": "6 PMs · 20 Berater · ~45 gleichzeitige Projekte",
+        "scale": "6 PMs · 20 Berater",
         "desc": "Aufbau des unternehmensinternen Projektbüros von Grund auf: Methodik, Governance, Rituale, Artefakte und KPIs, angepasst an den realen Kontext der Organisation. Eine Struktur, die noch Jahre nach der Implementierung operational und als interne Referenz bleibt."
       },
       "p4": {

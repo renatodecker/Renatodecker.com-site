@@ -119,8 +119,8 @@
       "location": "Criciúma, SC, Brasil",
       "stat1": "20+",
       "stat1label": "años en proyectos complejos",
-      "stat2": "45",
-      "stat2label": "proyectos activos gestionados",
+      "stat2": "100+",
+      "stat2label": "clientes atendidos",
       "stat3": "24/7",
       "stat3label": "operaciones críticas lideradas",
       "cta": "Ver servicios",
@@ -131,7 +131,7 @@
       "title": "Resumen Ejecutivo",
       "p1": "Más de 20 años entregando proyectos de alta complejidad en entornos donde detenerse no es una opción. Del análisis técnico a la gestión ejecutiva — pasando por desarrollo de software, liderazgo de producto y gestión de portafolio — con foco en implantación ERP enterprise y estructuración de PMO a escala. Actualmente, Arquitecto de Soluciones en Agrosys Tecnologia.",
       "p2": "Especialista en programas de implantación multi-módulo con integración entre sistemas legados, plataformas de terceros y operaciones 24/7. Experiencia creando PMO desde cero — desde la definición de metodología hasta la implementación de gobernanza, rituales e indicadores que funcionan más allá del proyecto inicial.",
-      "p3": "Portafolio con proyectos en todas las regiones de Brasil y mercados de América Latina — Paraguay, Perú y Venezuela — con equipos multidisciplinarios de hasta 20 profesionales, ~45 proyectos simultáneos y trayectoria consistente de entrega en plazo y dentro del alcance acordado."
+      "p3": "Portafolio con proyectos en todas las regiones de Brasil y mercados de América Latina — Paraguay, Perú y Venezuela — con equipos multidisciplinarios de hasta 20 profesionales, más de 100 clientes atendidos y trayectoria consistente de entrega en plazo y dentro del alcance acordado."
     },
     "exp": {
       "title": "Experiencia",
@@ -147,7 +147,7 @@
         "title": "Gerente de Implantación",
         "period": "jun 2022 – nov 2026",
         "duration": "4 años 6 meses",
-        "desc": "Gestión del área de Implantación con 8 GPs y 30 consultores, portafolio de ~45 proyectos activos — más de 20 implantaciones para nuevos clientes y +40 en clientes existentes. Proyectos en todas las regiones de Brasil y América Latina (Paraguay, Perú y Venezuela). Modelado de la metodología de implantación, reduciendo costos y tiempo de entrega, y formación de gerentes de proyectos."
+        "desc": "Gestión del área de Implantación de ERP, con 8 GPs y 30 consultores: 29 implantaciones en clientes nuevos llevadas a go-live y más de 400 proyectos cerrados en clientes existentes. Más de 100 clientes atendidos, en 18 estados y en las 5 regiones de Brasil, además de proyectos en Paraguay y Venezuela. Modelado de la metodología de implantación, reduciendo costos y tiempo de entrega, y formación de gerentes de proyectos."
       },
       "r3": {
         "title": "Gerente de Productos",
@@ -259,7 +259,7 @@
       "p3": {
         "tag": "PMO · Estructuración Corporativa",
         "title": "Creación del PMO & Metodología de Gestión",
-        "scale": "6 GPs · 20 consultores · ~45 proyectos simultáneos",
+        "scale": "6 GPs · 20 consultores",
         "desc": "Creación de la oficina de proyectos de la empresa desde cero: metodología, gobernanza, rituales, artefactos e indicadores adaptados al contexto real de la organización. Estructura que permanece operacional y como referencia interna años después de su implementación."
       },
       "p4": {

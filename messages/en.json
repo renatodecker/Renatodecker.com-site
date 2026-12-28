@@ -119,8 +119,8 @@
       "location": "Criciúma, SC, Brazil",
       "stat1": "20+",
       "stat1label": "years in complex projects",
-      "stat2": "45",
-      "stat2label": "active projects managed",
+      "stat2": "100+",
+      "stat2label": "clients served",
       "stat3": "24/7",
       "stat3label": "critical operations led",
       "cta": "View services",
@@ -131,7 +131,7 @@
       "title": "Executive Summary",
       "p1": "Over 20 years delivering high-complexity projects in environments where stopping is not an option. From technical analysis to executive management — across software development, product leadership, and portfolio governance — with a focus on enterprise ERP implementation and PMO structuring at scale. Currently Solutions Architect at Agrosys Tecnologia.",
       "p2": "Specialist in multi-module implementation programs integrating legacy systems, third-party platforms, and 24/7 operations. Experience building PMOs from scratch — from methodology definition to governance implementation, rituals, and KPIs that outlast the initial project.",
-      "p3": "Portfolio spanning projects across all regions of Brazil and Latin American markets — Paraguay, Peru, and Venezuela — with cross-functional teams of up to 20 professionals, ~45 simultaneous projects, and a consistent track record of on-time, within-scope delivery."
+      "p3": "Portfolio spanning projects across all regions of Brazil and Latin American markets — Paraguay, Peru, and Venezuela — with cross-functional teams of up to 20 professionals, over 100 clients served, and a consistent track record of on-time, within-scope delivery."
     },
     "exp": {
       "title": "Experience",
@@ -147,7 +147,7 @@
         "title": "Implementation Manager",
         "period": "Jun 2022 – Nov 2026",
         "duration": "4 years 6 months",
-        "desc": "Managed the Implementation area with 8 PMs and 30 consultants, portfolio of ~45 active projects — 20+ implementations for new clients and 40+ for existing ones. Projects across all regions of Brazil and Latin America (Paraguay, Peru, and Venezuela). Redesigned the implementation methodology, reducing costs and delivery time, and developed project managers."
+        "desc": "Managed the ERP Implementation area, with 8 PMs and 30 consultants: 29 new-client implementations taken to go-live and more than 400 projects closed for existing clients. Over 100 clients served, across 18 states and all 5 regions of Brazil, plus projects in Paraguay and Venezuela. Redesigned the implementation methodology, reducing costs and delivery time, and developed project managers."
       },
       "r3": {
         "title": "Product Manager",
@@ -259,7 +259,7 @@
       "p3": {
         "tag": "PMO · Corporate Structuring",
         "title": "PMO Creation & Management Methodology",
-        "scale": "6 PMs · 20 consultants · ~45 simultaneous projects",
+        "scale": "6 PMs · 20 consultants",
         "desc": "Built the company's project office from scratch: methodology, governance, rituals, artifacts, and KPIs adapted to the organization's real context. A structure that remains operational and is referenced internally years after implementation."
       },
       "p4": {
